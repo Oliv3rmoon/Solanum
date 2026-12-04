@@ -1,39 +1,51 @@
 <p align="center">
-  <img src="assets/branding/solanum-logo-1024.png" width="160" alt="Solanum logo">
+  <img src="assets/branding/solanum-logo-1024.png" width="160" alt="Solanum 1.0: Herbarium logo">
 </p>
 
 <h1 align="center">Solanum</h1>
 
 <p align="center">
-  <strong>The store for PS5 homebrew. Install, update, roll back and uninstall apps from their own GitHub releases, each checked against a pinned SHA-256.</strong>
+  <strong>The open-source PS5 homebrew store. Install, update, roll back, and uninstall apps directly from their GitHub releases, verified against pinned SHA-256 digests.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Oliv3rmoon/Solanum/releases"><img src="https://img.shields.io/github/v/release/Oliv3rmoon/Solanum?include_prereleases" alt="Latest release"></a>
-  <a href="https://discord.gg/pSqgRU3YP9"><img src="https://img.shields.io/badge/discord-join%20nightly-5865F2?logo=discord&logoColor=white" alt="Discord: join nightly"></a>
-  <a href="https://github.com/Oliv3rmoon/Solanum/stargazers"><img src="https://img.shields.io/github/stars/Oliv3rmoon/Solanum?style=social" alt="GitHub stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License: GPL-3.0-or-later"></a>
-  <a href="https://buymeacoffee.com/oliv3rmoon"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-e5484d?logo=buymeacoffee&logoColor=white" alt="Buy me a coffee"></a>
+  <sub>Title ID <code>PPSA76526</code> · Web Catalog: <a href="https://oliv3rmoon.github.io/Solanum-Catalog/">oliv3rmoon.github.io/Solanum-Catalog</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Oliv3rmoon/Solanum/releases/latest"><strong>Download the latest release</strong></a><br>
-  Test builds are on the <a href="https://github.com/Oliv3rmoon/Solanum/releases">Releases page</a>, marked pre-release.
+  <a href="https://github.com/Oliv3rmoon/Solanum/releases"><img src="https://img.shields.io/github/v/release/Oliv3rmoon/Solanum?include_prereleases&style=for-the-badge&color=e82252&labelColor=12131b&label=PUBLIC%20BUILD" alt="Latest public build"></a>
+  <a href="https://discord.gg/pSqgRU3YP9"><img src="https://img.shields.io/badge/NIGHTLY-DISCORD-924eff?style=for-the-badge&logo=discord&logoColor=white&labelColor=12131b" alt="Discord: join nightly"></a>
+  <a href="https://nightly-insider.nightly-ps5.workers.dev"><img src="https://img.shields.io/badge/NIGHTLY-INSIDER-e82252?style=for-the-badge&labelColor=12131b" alt="nightly insider"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-GPL--3.0-6b7280?style=for-the-badge&labelColor=12131b" alt="License: GPL-3.0-or-later"></a>
+  <a href="https://buymeacoffee.com/oliv3rmoon"><img src="https://img.shields.io/badge/SUPPORT-BUY%20A%20COFFEE-e82252?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=12131b" alt="Buy me a coffee"></a>
 </p>
 
-<p align="center">If Solanum works for you, a ⭐ helps other PS5 owners find it.</p>
+<p align="center">
+  <a href="https://github.com/Oliv3rmoon/Solanum/releases/latest"><strong>Download latest release (0.4.0)</strong></a> ·
+  <a href="https://github.com/Oliv3rmoon/Solanum/releases">All releases &amp; source archives</a> ·
+  <a href="https://oliv3rmoon.github.io/Solanum-Catalog/">Browse web catalog (154 apps)</a>
+</p>
 
-Solanum, named after the genus at the heart of the nightshade family, is a Nightshade app by **[Oliv3rmoon](https://github.com/Oliv3rmoon)**: a PS5 homebrew store for the 154 apps of the open catalog at [Oliv3rmoon/Solanum-Catalog](https://github.com/Oliv3rmoon/Solanum-Catalog), which is also on the web, with a page for each app: **<https://oliv3rmoon.github.io/Solanum-Catalog/>**. The latest release is **0.3.0**, a full release; what changed is in the [changelog](docs/CHANGELOG.md).
+> [!IMPORTANT]
+> **Project Quicksilver Public Rollout — Solanum 1.0: Herbarium (`PPSA76526`) is coming soon alongside Nightshade 2.**
+> Solanum 1.0 graduates Solanum to General Availability *(in active development; physical PS5 verification pending)* as the **Nightshade Family Rollout Hub** — featuring a hardened PS5 install/update/rollback engine, automatic **NightMount 2.0** post-install home-screen rescans & live X-Ray telemetry, **optional Nightshade 2 runtime pack installs** & Title ID migration awareness (`PPSA99010 → PPSA75483`), pause/resume download queues with MB/s & ETA, the **Project Quicksilver Herbarium** storefront, **18 offline Living Seasons**, **DualSense battery % HUD**, a **paired LAN phone companion**, and **one-click redacted diagnostics export**.
+> **Current live build:** **[0.4.0](https://github.com/Oliv3rmoon/Solanum/releases/tag/0.4.0)** stays live on GitHub Releases with `PPSA76526.zip`, `SHA256SUMS`, and its matching GPL Corresponding Source (`Solanum-0.4.0-source.tar.gz`).
+
+<p align="center"><sub>If Solanum works for you, a ⭐ on GitHub helps other PS5 owners find it.</sub></p>
+
+---
+
+Solanum, named after the genus at the heart of the nightshade family, is a Nightshade app by **[Oliv3rmoon](https://github.com/Oliv3rmoon)**: a PS5 homebrew store for the **154 apps** of the open catalog at [Oliv3rmoon/Solanum-Catalog](https://github.com/Oliv3rmoon/Solanum-Catalog), also browseable on the web at **<https://oliv3rmoon.github.io/Solanum-Catalog/>**. The current published release is **[0.4.0](https://github.com/Oliv3rmoon/Solanum/releases/tag/0.4.0)**; full history is in the [changelog](docs/CHANGELOG.md).
 
 ## Why Solanum
 
-- **A catalog you can read.** 154 apps, among them ProsperoStore's catalog's apps with a public release (but for backup tools, a bundled game WAD, two releases with nothing installable to check, and a few left out by choice): media players and clients for your own servers, emulators, decompilations, recompilations and engine ports that run your own game files, games with their own assets, AI apps and tools. Browse them by category (the Nightshade family first) or search by name, author or tag (`#emulator`, `#recomp`). Each has a page with what it does, its author, its stars on GitHub, its license (or **No license**), an **attested** badge when its own CI attests its builds, **Needs your own game files** for a port, **Pre-release** when its newest release is one, its newest version and notes, and a QR code to its source.
-- **Every release pinned.** The catalog's workflow downloads each app's newest release, checks it, and records its SHA-256, size and content version. Solanum checks every download against that pin, and against the release's checksum file or GitHub's digest when there is one, as it arrives and again before it is unpacked. One that doesn't match is never unpacked.
-- **Install, update, open.** Install puts an app in `/data/homebrew/<title ID>` beside Solanum, or on an extended or USB drive. Update replaces an older version's files and keeps your own. Open closes Solanum and starts the app.
-- **Undo anything.** **Versions** installs any release, an older one too; **Roll back** puts the version before back in one press, without downloading it; **Skip** an update or **Hold** an app's updates; **Uninstall** removes the app's folder and its home-screen entry, and its data folder when you tick it.
-- **Updates in one place.** One tab lists every installed app with a newer release, with its changelog beside it, and **Update all**. Switch on *Update apps by themselves* (Settings > Store) and they update after each refresh, except the ones you hold or skipped. Downloads wait in a queue, run up to three at once, and go on from where they stopped.
-- **Your catalogs, your music.** Add another catalog (a GitHub `owner/name` or an HTTPS `catalog.json`) in Settings > Catalogs; its apps are marked third-party and checked against GitHub alone. Put WAV, MP3 or OGG files in `/data/solanum/music` and they play behind the store, in order or shuffled, and fade out as an app opens.
-- **Free, open and quiet.** Ten languages, and a USB keyboard works as well as the controller. No ads, no account, no tracking and no server of its own; free software under the GPL. Solanum never offers game files: no release in the catalog carries game data, ROMs, BIOS or keys, and no backup tools are listed.
+- **A catalog you can read.** 154 apps, including public-release apps from the PS5 homebrew ecosystem (excluding backup tools, releases with bundled game WADs/data, uncheckable archives, and a few omitted by choice): media players and clients for your own servers, emulators, decompilations, recompilations and engine ports that run your own game files, games with their own assets, AI apps and tools. Browse by category (the Nightshade family first) or search by name, author or tag (`#emulator`, `#recomp`). Each app page shows its summary, author, GitHub stars, license (or **No license**), an **attested** badge when CI attests builds, **Needs your own game files** for ports, **Pre-release** when applicable, version notes, and a QR code to its source.
+- **Every release pinned.** The catalog's workflow downloads each app's newest release, verifies it, and records its SHA-256, size and content version. Solanum verifies every download against that pin — and against the release's checksum file or GitHub digest when present — as it arrives and again before unpacking. Mismatches are never unpacked.
+- **Install, update, open.** Install places an app in `/data/homebrew/<title ID>` beside Solanum, or on an extended or USB drive. Update replaces an older version's files and preserves your data. Open closes Solanum and launches the app.
+- **Undo anything.** **Versions** installs any release, including older ones; **Roll back** restores the previous version in one press without re-downloading; **Skip** an update or **Hold** an app's updates; **Uninstall** removes the app's folder and home-screen entry, and optionally its data folder.
+- **Updates in one place.** One tab lists every installed app with a newer release alongside its changelog and **Update all**. Enable *Update apps by themselves* (Settings > Store) to update after each refresh (respecting Hold/Skip). Queued downloads run up to three concurrently and resume cleanly where they stopped.
+- **Your catalogs, your music.** Add custom catalogs (a GitHub `owner/name` or HTTPS `catalog.json`) in Settings > Catalogs; their apps are marked third-party and checked against GitHub directly. Drop WAV, MP3 or OGG tracks in `/data/solanum/music` to play behind the store and fade out on app launch.
+- **Free, open and quiet.** Ten languages, plus USB keyboard support alongside DualSense. No ads, no account, no tracking, and no proprietary store backend; free software under GPL-3.0-or-later. Solanum never distributes copyrighted game data, ROMs, BIOS, or keys, and lists no backup tools.
 
 ## Solanum and ProsperoStore
 
@@ -54,25 +66,19 @@ ProsperoStore is another PS5 homebrew store. Here is where they differ. A dash m
 | Background music | Your own WAV, MP3 or OGG files | Its own song, or your own `background.mp3` |
 | Title ID | `PPSA76526` | `PPSA99000` |
 
-## nightly insider
-
-**nightly insider** is early access to the Nightshade family's new builds for members of nightly on Discord. For now it covers Nightshade and Dulcamara: Nightshade builds after v1.010.012 and Dulcamara builds after 0.2.12 go to insiders first and are published on GitHub for everyone about two months later. Solanum's releases come out here as before.
-
-To become one, join [nightly on Discord](https://discord.gg/pSqgRU3YP9), verify, run `/rank Tester` in #bot-commands, then sign in with Discord at [nightly-insider.nightly-ps5.workers.dev](https://nightly-insider.nightly-ps5.workers.dev) to get your code.
-
 ## Install
 
 1. Download `PPSA76526.zip` from the [latest release](https://github.com/Oliv3rmoon/Solanum/releases/latest) and unzip it.
-2. Copy its `PPSA76526` folder to `/data/homebrew/` on the PS5 over FTP, as you install the other Nightshade apps, and set its permissions to `777` (in FileZilla: right-click the folder, *File permissions*, `777`, recurse into subdirectories). Without them the PS5 says *"Can't start the game or app"*.
-3. Restart ShadowMountPlus (or the console). **Solanum** appears on the home screen.
+2. Copy its `PPSA76526` folder to `/data/homebrew/` on the PS5 over FTP and set its permissions to `777` recursively (in FileZilla: right-click the folder → *File permissions* → `777` → recurse into subdirectories). Without `777`, the PS5 reports *"Can't start the game or app"*.
+3. Restart NightMount / ShadowMountPlus (or the console). **Solanum** appears on the home screen.
 
 Its title ID, `PPSA76526`, spells SOLAN on a phone keypad; its data lives in `/data/solanum/`.
 
-Solanum needs what the other Nightshade apps need: a HEN with the payload loader on port 9021 (etaHEN, or another with an ELF loader there), which takes Solanum's install helper and its launch payload, and `/data` unlocked so it can see the apps already installed (LegacyJB, etaHEN's *Legacy CMD server*, or the Lapy helper it carries; see [Unlocking /data](https://github.com/Oliv3rmoon/Mandrake/blob/main/docs/GUIDE.md#unlocking-data-so-swanstationps5-can-see-your-games)). Once running, Solanum updates itself from this repository's releases.
+Solanum needs what the other Nightshade apps need: a HEN with the payload loader on port 9021 (etaHEN, or another with an ELF loader there) for its install helper and launch payload, and `/data` unlocked so it can inspect installed apps (LegacyJB, etaHEN's *Legacy CMD server*, or the bundled Lapy helper; see [Unlocking /data](https://github.com/Oliv3rmoon/Mandrake/blob/main/docs/GUIDE.md#unlocking-data-so-swanstationps5-can-see-your-games)). Once running, Solanum updates itself from this repository's releases.
 
 ## Docs
 
-- **[Guide](docs/GUIDE.md):** [using it](docs/GUIDE.md#using-it) (the controls and the USB keyboard), [background music](docs/GUIDE.md#background-music), [how an install works](docs/GUIDE.md#how-an-install-works), [custom catalogs](docs/GUIDE.md#custom-catalogs), [updates](docs/GUIDE.md#updates) and [building from source](docs/GUIDE.md#building-from-source).
+- **[Guide](docs/GUIDE.md):** [using it](docs/GUIDE.md#using-it) (controls & USB keyboard), [background music](docs/GUIDE.md#background-music), [how an install works](docs/GUIDE.md#how-an-install-works), [custom catalogs](docs/GUIDE.md#custom-catalogs), [updates](docs/GUIDE.md#updates) and [building from source](docs/GUIDE.md#building-from-source) *(complete matching GPL Corresponding Source archives ship alongside every binary release on [GitHub Releases](https://github.com/Oliv3rmoon/Solanum/releases))*.
 - **[Changelog](docs/CHANGELOG.md)**, [Privacy policy](PRIVACY.md), [Third-party notices](THIRD_PARTY_NOTICES.md) and [Contributing](CONTRIBUTING.md).
 - **Add your app to the catalog:** open a pull request on [Solanum-Catalog](https://github.com/Oliv3rmoon/Solanum-Catalog), or see the website's [Submit your app](https://oliv3rmoon.github.io/Solanum-Catalog/submit/) page. A public repository and a GitHub release whose ZIP holds the app's folder, with no game files in it. [The guide](docs/GUIDE.md#add-an-app-to-the-catalog) has the details.
 
@@ -85,17 +91,23 @@ Solanum needs what the other Nightshade apps need: a HEN with the payload loader
 
 ## The Nightshade family
 
-Solanum is one of seven repositories in the Nightshade family, all by [Oliv3rmoon](https://github.com/Oliv3rmoon): the same black-and-red look, one Discord.
+<p align="center">
+  <img src="docs/images/quicksilver-family-rollout.jpg" width="100%" alt="Project Quicksilver — The Nightshade Family Rollout: all seven sculpted obsidian-glass PS5 homebrew apps">
+</p>
 
-| App | What it is |
-| --- | --- |
-| [**Nightshade**](https://github.com/Oliv3rmoon/Nightshade) | The Switch emulator for PS5 homebrew |
-| [**Physalis**](https://github.com/Oliv3rmoon/Physalis) | Live TV, movies and Plex on the PS5 |
-| [**Datura**](https://github.com/Oliv3rmoon/Datura) | Game streaming from your PC to the PS5 |
-| [**Mandrake**](https://github.com/Oliv3rmoon/Mandrake) | PS1 emulation, with two emulators |
-| [**Dulcamara**](https://github.com/Oliv3rmoon/Dulcamara) | RPG Maker 2000 and 2003 games, and Ren'Py visual novels |
-| **Solanum** (this repo) | A store for PS5 homebrew, with its catalog [on the web](https://oliv3rmoon.github.io/Solanum-Catalog/) |
-| [**Belladonna**](https://github.com/Oliv3rmoon/Belladonna) | Nightshade's PS5 Vulkan driver |
+All eight public repositories and **NightMount 2.0** by **[Oliv3rmoon](https://github.com/Oliv3rmoon)** are upgrading together under **Project Quicksilver** — one obsidian visual language, one Discord ([nightly](https://discord.gg/pSqgRU3YP9)):
+
+| App | What it is | Title ID / Role |
+| --- | --- | --- |
+| [**Nightshade 2**](https://github.com/Oliv3rmoon/Nightshade) | Multi-system PS5 emulator hub (**Switch runs on PS5 today**; 31 systems in development, 2 planned). | `PPSA99008` |
+| [**Dulcamara**](https://github.com/Oliv3rmoon/Dulcamara) | RPG Maker 2000/2003 & Ren'Py visual novel player — **Dulcamara 3.0: Nocturne** upcoming. | `PPSA75483` |
+| [**Physalis**](https://github.com/Oliv3rmoon/Physalis) | Live TV, IPTV playlists, Xtream, MPEG-2, and Plex — **Physalis 2.0: Lantern** upcoming. | `PPSA99003` |
+| [**Datura**](https://github.com/Oliv3rmoon/Datura) | Moonlight PC-to-PS5 game streaming up to 4K 120 FPS — **Datura 2.0: Moonbeam** upcoming. | `PPSA99002` |
+| [**Mandrake**](https://github.com/Oliv3rmoon/Mandrake) | PlayStation 1 emulation with SwanStation & Beetle PSX — **Mandrake 2.0: Sovereign** upcoming. | `PPSA98510` |
+| **Solanum** *(this repo)* ([catalog](https://oliv3rmoon.github.io/Solanum-Catalog/)) | Open-source PS5 homebrew store backed by 154 SHA-256-pinned apps — **Solanum 1.0: Herbarium** upcoming. | `PPSA76526` |
+| [**Petunia**](https://github.com/Oliv3rmoon/Petunia) | Native PS5 internet radio client powered by Radio Browser — **Petunia 1.0: Resonance** upcoming. | `PPSA99017` |
+| [**Belladonna 2.0**](https://github.com/Oliv3rmoon/Belladonna) | Nightshade 2's PS5 Vulkan/RADV graphics and frame-pacing stack. | driver library |
+| **NightMount 2.0** *(coming with Nightshade 2)* | Drop-in GPL-3.0 Nightshade Edition upgrade of ShadowMountPlus 1.7 with X-Ray telemetry, bounded fan cooling, and home-screen forwarders *(PS5 verification pending)*. | PS5 ELF daemon |
 
 ## Built on
 
@@ -121,7 +133,7 @@ Thanks to the testers in the nightly Discord who try every test build and send l
 
 Solanum is free software under the GNU General Public License, version 3 or later ([LICENSE](LICENSE)). Every
 component keeps its own licence, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and the app folder
-carries their texts in `licenses/`. Each app it installs is its authors', under its own license.
+carries their texts in `licenses/`. Complete matching Corresponding Source archives ship alongside every binary release on [GitHub Releases](https://github.com/Oliv3rmoon/Solanum/releases). Each app it installs is its authors', under its own license.
 
 ## Disclaimer
 
@@ -129,4 +141,4 @@ Solanum is an unofficial project, not endorsed by Sony. It includes and download
 
 ## Help it grow
 
-Like Solanum? **[Star it](https://github.com/Oliv3rmoon/Solanum)** and **[join the Discord](https://discord.gg/pSqgRU3YP9)**.
+Like Solanum? **[Star it](https://github.com/Oliv3rmoon/Solanum)** and **[join nightly on Discord](https://discord.gg/pSqgRU3YP9)**.

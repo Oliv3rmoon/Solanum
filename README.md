@@ -21,21 +21,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Oliv3rmoon/Solanum/releases/latest"><strong>Download latest release (0.4.0)</strong></a> ·
+  <a href="https://github.com/Oliv3rmoon/Solanum/releases/latest"><strong>Download Wave 1 (Solanum 1.0.0 + NightMount 2.0)</strong></a> ·
   <a href="https://github.com/Oliv3rmoon/Solanum/releases">All releases &amp; source archives</a> ·
+  <a href="https://nightly-store.nightly-ps5.workers.dev">Nightly Store</a> ·
   <a href="https://oliv3rmoon.github.io/Solanum-Catalog/">Browse web catalog (154 apps)</a>
 </p>
 
 > [!IMPORTANT]
-> **Project Quicksilver Public Rollout — Solanum 1.0: Herbarium (`PPSA76526`) is coming soon alongside Nightshade 2.**
-> Solanum 1.0 graduates Solanum to General Availability *(in active development; physical PS5 verification pending)* as the **Nightshade Family Rollout Hub** — featuring a hardened PS5 install/update/rollback engine, automatic **NightMount 2.0** post-install home-screen rescans & live X-Ray telemetry, **optional Nightshade 2 runtime pack installs** & Title ID migration awareness (`PPSA99010 → PPSA75483`), pause/resume download queues with MB/s & ETA, the **Project Quicksilver Herbarium** storefront, **18 offline Living Seasons**, **DualSense battery % HUD**, a **paired LAN phone companion**, and **one-click redacted diagnostics export**.
-> **Current live build:** **[0.4.0](https://github.com/Oliv3rmoon/Solanum/releases/tag/0.4.0)** stays live on GitHub Releases with `PPSA76526.zip`, `SHA256SUMS`, and its matching GPL Corresponding Source (`Solanum-0.4.0-source.tar.gz`).
+> **Project Quicksilver Wave 1: Foundation is LIVE — Solanum 1.0: Herbarium (`PPSA76526`) + NightMount 2.0 (`shadowmountplus.elf`)!**
+> **[Solanum 1.0.0](https://github.com/Oliv3rmoon/Solanum/releases/tag/1.0.0)** is now live on GitHub Releases *(Colab Linux ASan/UBSan/TSan + PS5 cross-compile verified; physical PS5 hardware testing in progress)* alongside Wave 1 companion **NightMount 2.0**, `SHA256SUMS`, and complete matching GPL-3.0 Corresponding Source archives (`Solanum-1.0.0-source.tar.gz` & `NightMount-2.0.0-source.tar.gz`).
+> **How Waves 2–4 ship:** Install **Solanum 1.0 + NightMount 2.0** once from GitHub Releases. Upcoming public Project Quicksilver family apps (**Wave 2:** Datura 2.0, Physalis 2.0, Petunia 1.0 · **Wave 3:** Dulcamara 3.0, Mandrake 2.0 · **Wave 4:** Nightshade 2 × Belladonna 2.0) install **1-click directly inside Solanum** via `https://nightly-store.nightly-ps5.workers.dev` (SHA-256 pinned in `Solanum-Catalog`, with public GPL-3.0 source at `/v1/source/<app>/<tag>/`). Verified `nightly` Discord Insiders receive Waves 2–4 **3–5 days early** at **[nightly-insider.nightly-ps5.workers.dev](https://nightly-insider.nightly-ps5.workers.dev)**.
 
 <p align="center"><sub>If Solanum works for you, a ⭐ on GitHub helps other PS5 owners find it.</sub></p>
 
 ---
 
-Solanum, named after the genus at the heart of the nightshade family, is a Nightshade app by **[Oliv3rmoon](https://github.com/Oliv3rmoon)**: a PS5 homebrew store for the **154 apps** of the open catalog at [Oliv3rmoon/Solanum-Catalog](https://github.com/Oliv3rmoon/Solanum-Catalog), also browseable on the web at **<https://oliv3rmoon.github.io/Solanum-Catalog/>**. The current published release is **[0.4.0](https://github.com/Oliv3rmoon/Solanum/releases/tag/0.4.0)**; full history is in the [changelog](docs/CHANGELOG.md).
+Solanum, named after the genus at the heart of the nightshade family, is a Nightshade app by **[Oliv3rmoon](https://github.com/Oliv3rmoon)**: a PS5 homebrew store for the **154 apps** of the open catalog at [Oliv3rmoon/Solanum-Catalog](https://github.com/Oliv3rmoon/Solanum-Catalog), also browseable on the web at **<https://oliv3rmoon.github.io/Solanum-Catalog/>**. The current published release is **[1.0.0: Herbarium](https://github.com/Oliv3rmoon/Solanum/releases/tag/1.0.0)**; full history is in the [changelog](docs/CHANGELOG.md).
 
 ## Why Solanum
 
@@ -99,15 +100,15 @@ All eight public repositories and **NightMount 2.0** by **[Oliv3rmoon](https://g
 
 | App | What it is | Title ID / Role |
 | --- | --- | --- |
-| [**Nightshade 2**](https://github.com/Oliv3rmoon/Nightshade) | Multi-system PS5 emulator hub (**Switch runs on PS5 today**; 31 systems in development, 2 planned). | `PPSA99008` |
-| [**Dulcamara**](https://github.com/Oliv3rmoon/Dulcamara) | RPG Maker 2000/2003 & Ren'Py visual novel player — **Dulcamara 3.0: Nocturne** upcoming. | `PPSA75483` |
-| [**Physalis**](https://github.com/Oliv3rmoon/Physalis) | Live TV, IPTV playlists, Xtream, MPEG-2, and Plex — **Physalis 2.0: Lantern** upcoming. | `PPSA99003` |
-| [**Datura**](https://github.com/Oliv3rmoon/Datura) | Moonlight PC-to-PS5 game streaming up to 4K 120 FPS — **Datura 2.0: Moonbeam** upcoming. | `PPSA99002` |
-| [**Mandrake**](https://github.com/Oliv3rmoon/Mandrake) | PlayStation 1 emulation with SwanStation & Beetle PSX — **Mandrake 2.0: Sovereign** upcoming. | `PPSA98510` |
-| **Solanum** *(this repo)* ([catalog](https://oliv3rmoon.github.io/Solanum-Catalog/)) | Open-source PS5 homebrew store backed by 154 SHA-256-pinned apps — **Solanum 1.0: Herbarium** upcoming. | `PPSA76526` |
-| [**Petunia**](https://github.com/Oliv3rmoon/Petunia) | Native PS5 internet radio client powered by Radio Browser — **Petunia 1.0: Resonance** upcoming. | `PPSA99017` |
-| [**Belladonna 2.0**](https://github.com/Oliv3rmoon/Belladonna) | Nightshade 2's PS5 Vulkan/RADV graphics and frame-pacing stack. | driver library |
-| **NightMount 2.0** *(coming with Nightshade 2)* | Drop-in GPL-3.0 Nightshade Edition upgrade of ShadowMountPlus 1.7 with X-Ray telemetry, bounded fan cooling, and home-screen forwarders *(PS5 verification pending)*. | PS5 ELF daemon |
+| [**Nightshade 2**](https://github.com/Oliv3rmoon/Nightshade) | Multi-system PS5 emulator hub (**Wave 4** · Solanum-exclusive public drop + 3–5d Insider Early Access). | `PPSA99008` |
+| [**Dulcamara**](https://github.com/Oliv3rmoon/Dulcamara) | 17-engine visual novel & RPG hub (**Dulcamara 3.0: Nocturne** · **Wave 3** · Solanum-exclusive + 3–5d Insider Early Access). | `PPSA75483` |
+| [**Physalis**](https://github.com/Oliv3rmoon/Physalis) | Live TV, IPTV playlists, Xtream, MPEG-2, and Plex (**Physalis 2.0: Lantern** · **Wave 2** · Solanum-exclusive + 3–5d Insider Early Access). | `PPSA99003` |
+| [**Datura**](https://github.com/Oliv3rmoon/Datura) | Moonlight PC-to-PS5 game streaming up to 4K 120 FPS (**Datura 2.0: Moonbeam** · **Wave 2** · Solanum-exclusive + 3–5d Insider Early Access). | `PPSA99002` |
+| [**Mandrake**](https://github.com/Oliv3rmoon/Mandrake) | PlayStation 1 emulation with SwanStation & Beetle PSX (**Mandrake 2.0: Sovereign** · **Wave 3** · Solanum-exclusive + 3–5d Insider Early Access). | `PPSA98510` |
+| **Solanum** *(this repo)* ([catalog](https://oliv3rmoon.github.io/Solanum-Catalog/)) | Open-source PS5 homebrew store backed by 154 SHA-256-pinned apps — **Solanum 1.0: Herbarium LIVE (Wave 1)**. | `PPSA76526` |
+| [**Petunia**](https://github.com/Oliv3rmoon/Petunia) | Native PS5 internet radio client powered by Radio Browser (**Petunia 1.0: Resonance** · **Wave 2** · Solanum-exclusive + 3–5d Insider Early Access). | `PPSA99017` |
+| [**Belladonna 2.0**](https://github.com/Oliv3rmoon/Belladonna) | Nightshade 2's PS5 Vulkan/RADV graphics and frame-pacing stack (**Wave 4**). | driver library |
+| **NightMount 2.0** *(included in Wave 1)* | Drop-in GPL-3.0 Nightshade Edition upgrade of ShadowMountPlus 1.7 with X-Ray telemetry, bounded fan cooling, and auto-rescans — **LIVE in Wave 1**. | PS5 ELF daemon |
 
 ## Built on
 

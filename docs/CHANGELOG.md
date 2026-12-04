@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.0 — Solanum 1.0: Herbarium (2026-12-04)
+
+Wave 1: Foundation release (`contentVersion` `01.000.000`, `PPSA76526`, `/data/solanum` preserved), shipping together with **NightMount 2.0** (`shadowmountplus.elf` / `NightMount-2.0.0.zip`).
+
+- **PlayStation-Store-grade Project Quicksilver UI & 4K Home/Launch Art.** New default **Herbarium** glass theme (`#0B0B0D` obsidian with dual ruby-crimson & amethyst-violet ambient orbs and drifting micro-motes, `#D4142F` ruby focus, `#8A5CF5` amethyst secondary, `#DCE0EC` liquid-mercury rims, zero yellow/gold accents), **Nightshade Family Live Hero Spotlight Card** + **2×4 Visual Card Grid** with inline progress bars, redesigned **Hero Header Card** on App Detail Pages, 4K BC7 PS5 Home Screen (`pic0.dds`) & Launch Splash (`pic1.dds`) art, **18 offline Living Seasons** (`Auto (all)` / `Holidays only` / `Off`, `Reduce motion`), and a live **DualSense battery % HUD** with Herbarium lightbar colors.
+- **Solanum-Exclusive Nightshade Family Delivery & 1-Click Suite Setup (`L2`).** Supports Solanum-exclusive family distribution via `https://nightly-store.nightly-ps5.workers.dev` (with `X-Solanum-Client: 1`, SHA-256 catalog pinning, HTTP `Range`/`206` resumable downloads, and public GPL-3.0 Corresponding Source QR/links) plus **L2 1-click Install Nightshade Suite**.
+- **Hardened PS5 install helper & unified self-updater.** Tolerates PS5 nullfs/exFAT mount-root `fsync` and `chmod` quirks while failing closed on real storage faults (`EIO`, `ENOSPC`, `EROFS`, `EDQUOT`), sets `0777` with best-effort `chown(0, 0)`, swaps `sce_module` and `eboot.bin` strictly last with pre-rollback failure capture and bounded rollback, uses atomic `O_APPEND` logging + `/data/solanum/logs/install-last.log`, enforces HTTPS-only redirects, replaces the fixed 25 s timeout with stall detection, and preserves verified ZIPs for zero-redownload retries.
+- **NightMount 2.0 integration.** Connects over loopback (`127.0.0.1:10101`, strict `HTTP POST` JSON) for automatic post-install home-screen rescans and lock-free X-Ray telemetry snapshots, falling back cleanly on HTTP `404` for stock ShadowMountPlus.
+- **Optional runtime packs & Title ID migration.** Dedicated `install-pack` helper verb strictly confines extraction to `runtimes/<pack_id>` or `/data/<name>/runtimes/<pack_id>`, supporting **Nightshade 2** (`PPSA99008`: `dolphin`, `pcsx2`, `cemu`), **Dulcamara 3.0: Nocturne** (`PPSA75483`: 12 modular packs incl. `gemrb`), and bidirectional **Title ID migration** (`PPSA99010` ↔ `PPSA75483`) while preserving `/data/dulcamara`.
+- **Pause/Resume queue & batch family updates.** Queue holds up to 32 jobs with live transfer rate (`MB/s`), ETA, clean **Pause / Resume** preserving `.zip.part` for HTTP `Range` continuation, **Update all**, and **Update all family apps**.
+- **Paired LAN Phone Companion & One-Click Diagnostics Export.** Opt-in LAN web companion (port `8788`, off by default, 256-bit QR token → `HttpOnly; SameSite=Strict` cookie, CSP, Host/Origin checks, on-console confirmation for third-party installs/uninstalls) and atomic redacted Diagnostics Export to `/mnt/usb0..7` or `/data/solanum/diagnostics`.
+- **Ten languages & Tier 2 verification.** 528 strings across 10 languages with PS5 locale auto-detection; verified on Colab Linux (`clang-18` ASan/UBSan/TSan host suites + PS5 `prospero-clang` cross-compile `exit=0`; physical PS5 hardware confirmation pending).
+
 ## 0.5.0 (2026-11-05)
 
 The apps' own icons in the store, and a new icon for Solanum. A test release: a pre-release, which Solanum's own update

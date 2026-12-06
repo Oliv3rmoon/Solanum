@@ -48,6 +48,7 @@ Once Wave 4 is live publicly in Solanum, every app runs on a predictable lane so
 ## Solanum Upcoming Milestones
 
 ### Solanum 1.1 *(Queued — Week 2 Flagship Slot)*
+- **In-app Nightly Insider Early Access (`POST /v1/updates`):** Enter your 8-character Insider code once in **Settings > Store** to unlock 1-click early-access installs and updates across all 8 Nightshade Family apps and runtime packs directly inside Solanum (SHA-256 verified, clean fallback to public `nightly-store`).
 - **Kraken Mount awareness & FPKG overwrite guard:** Detect active Kraken Mount daemons via loopback telemetry (`127.0.0.1:10101` `kraken_mount_version`) and refuse unsafe overwrites over image/FPKG-mounted titles before unpack.
 - **Physical PS5 verification polish:** Incorporate real-console Insider telemetry from `Solanum 1.0: Herbarium` (install helper edge cases, queue resume on spotty hotspots, and NightMount 2.0 post-install home-screen rescans).
 - **Catalog growth & pack management:** Continue expanding the open [Solanum-Catalog](https://github.com/Oliv3rmoon/Solanum-Catalog) (currently **155 SHA-256-pinned apps**) and polish optional runtime pack management for Nightshade 2 (`dolphin`, `cemu`, `pcsx2`) and Dulcamara 3.0's 12 modular engine packs.
